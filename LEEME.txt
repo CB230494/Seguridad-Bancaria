@@ -1,0 +1,11 @@
+SEGURIDAD BANCARIA — DOS IMÁGENES CON DOS CÓDIGOS QR
+
+1. En GitHub cree un repositorio público, por ejemplo: seguridad-bancaria.
+2. Suba los cuatro archivos de esta carpeta a la RAÍZ del repositorio (no subir la carpeta contenedora).
+3. Abra Settings > Pages > Build and deployment > Deploy from a branch > main > /(root) > Save.
+4. Cuando GitHub Pages publique la página, abra:
+   https://USUARIO.github.io/seguridad-bancaria/codigos-qr.html
+5. Se producirán automáticamente DOS códigos QR: uno dirige a volante_1.png y el otro a volante_2.png.
+6. Desde esa página use «Imprimir / guardar PDF» para imprimir o guardar los QR.
+
+IMPORTANTE: los códigos QR deben generarse desde la URL pública final, NO desde archivos locales. Si cambia el nombre del repositorio o el dominio, hay que volver a imprimir los códigos. Las imágenes originales se conservan sin modificaciones.
